@@ -1,0 +1,192 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #fff;
+  background-color: #b2bec3;
+  display: grid;
+  place-items: center;
+}
+
+.container {
+  width: 800px;
+  height: 600px;
+  background-color: #fff;
+  display: flex;
+  user-select: none;
+}
+
+.ledger {
+  background-color: #2c3e50;
+  color: white;
+  flex: 1;
+  padding: 20px;
+}
+
+.ledger h2 {
+  text-transform: uppercase;
+  color: #f39c12;
+}
+
+.ledger h1,
+.ledger h2,
+.ledger h4 {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.inc-exp-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.inc-exp-container div {
+  font-size: 18px;
+  padding: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  flex: 1;
+}
+
+.inc-exp-container div p {
+  font-size: 22px;
+}
+
+.inc-exp-container div.inc {
+  border: 3px solid #1dd1a1;
+  color: #1dd1a1;
+  border-radius: 2px;
+}
+
+.inc-exp-container div.exp {
+  border: 3px solid #ee5253;
+  color: #ee5253;
+  border-radius: 2px;
+}
+
+#form {
+  padding: 5px;
+  margin-top: 10px;
+}
+
+.form-control label {
+  display: inline-block;
+  padding: 10px;
+  font-size: 18px;
+}
+
+input[type="text"],
+input[type="number"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  outline: none;
+  font-size: 16px;
+  border-radius: 3px;
+  border: 1px solid gray;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.btn {
+  font-size: 18px;
+  padding: 10px 0px;
+  width: 100%;
+  margin-top: 15px;
+  outline: none;
+  border: none;
+  background-color: #3498db;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.transaction {
+  flex: 1;
+  padding: 20px;
+  overflow-y: scroll;
+}
+
+h2 {
+  text-transform: uppercase;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ecf0f1;
+  margin-bottom: 9px;
+}
+
+.trans {
+  list-style: none;
+}
+
+.trans li {
+  background-color: #fff;
+  color: #333;
+  font-size: 18px;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  margin: 15px 0px;
+  border-radius: 3px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trans li.inc {
+  border-left: 5px solid #1dd1a1;
+}
+
+.trans li.exp {
+  border-left: 5px solid #ee5253;
+}
+
+.btn-del {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  border: none;
+  outline: none;
+  background-color: #ee5253;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-weight: 600;
+  color: white;
+  font-size: 18px;
+  line-height: 20px;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.trans li:hover .btn-del {
+  opacity: 1;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #1dd1a1;
+  border-radius: 8px;
+}
